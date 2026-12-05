@@ -5,7 +5,7 @@ description: Use when designing any Instagram/Facebook post, carousel, story or 
 
 # Design social posts in Bridget's style
 
-Applies to LegalEase, DesignEase and any brand designed under DesignEase. The full brand kit (logos, colours, examples) is in `brand-kit/` of the `bridgetbeatrixc/legalease-website` repo; read `brand-kit/STYLE-GUIDE.md` and the brand's `STYLE.md` first when you can.
+Applies to LegalEase, DesignEase and any brand designed under DesignEase. Brand kits: LegalEase in `brand-kit/` of `bridgetbeatrixc/legalease-website` (public); DesignEase in the private repo `bridgetbeatrixc/designease-brand-kit`. Read the kit's `STYLE-GUIDE.md` and the brand's `STYLE.md` first when you can.
 
 ## 1. Before designing
 
