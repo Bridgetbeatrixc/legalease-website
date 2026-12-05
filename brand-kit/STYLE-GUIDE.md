@@ -1,4 +1,4 @@
-# Shared style guide (LegalEase + DesignEase)
+# Shared style guide
 
 Rules collected from Bridget's feedback, Nov–Dec 2026. They apply to every feed post, carousel, story and ad unless a brand file says otherwise.
 
@@ -29,7 +29,7 @@ Rules collected from Bridget's feedback, Nov–Dec 2026. They apply to every fee
 
 Sizes: feed 1080×1350 (4:5), carousel 5 slides, story/reel cover 1080×1920 (keep key content in the centre 3:4 zone, y 240–1680), FB ad 1080×1080.
 
-## 4. Per-industry personality (reference: `designease/examples/photo-first-3-industries.jpg`)
+## 4. Per-industry personality (for client and mock-brand work)
 
 | Industry | Type | Palette | Layout idea |
 |---|---|---|---|
